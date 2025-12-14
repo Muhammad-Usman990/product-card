@@ -1,0 +1,85 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Card styling */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #eef2f5;
+}
+
+.product-card {
+    width: 300px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+/* Product image */
+.product-image {
+    width: 100%;
+    height: auto;
+}
+
+/* Product info */
+.product-info {
+    padding: 15px;
+}
+
+.product-title {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.product-price {
+    font-size: 1.2rem;
+    color: #27ae60;
+    margin-bottom: 8px;
+}
+
+.product-desc {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.add-cart {
+    background: #27ae60;
+    color: white;
+}
+
+.view-details {
+    background: #3498db;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+.btn:active {
+    transform: scale(0.98);
+}       
